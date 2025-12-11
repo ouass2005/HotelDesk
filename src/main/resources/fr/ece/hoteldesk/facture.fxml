@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="fr.ece.hoteldesk.controller.FactureController"
+            stylesheets="@facture.css">
+
+
+    <top>
+        <VBox alignment="CENTER_LEFT" spacing="8" styleClass="page-header">
+            <padding><Insets top="15" left="20" right="20" bottom="15"/></padding>
+
+            <Label text="Gestion des Factures" styleClass="title"/>
+            <Label text="Liste des paiements et factures générées" styleClass="subtitle"/>
+        </VBox>
+    </top>
+
+
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+
+
+            <HBox spacing="10">
+                <TextField fx:id="searchField" promptText="Rechercher (statut, id rés...)"
+                           styleClass="search-field"/>
+
+                <Button text="Rafraîchir" onAction="#refresh" styleClass="action-button"/>
+                <Button text="Marquer PAYÉE" onAction="#markPaid" styleClass="green-button"/>
+                <Button text="Supprimer" onAction="#deleteFacture" styleClass="delete-button"/>
+            </HBox>
+
+
+            <TableView fx:id="factureTable" prefHeight="500">
+                <columns>
+                    <TableColumn fx:id="colDate" text="Date" prefWidth="120"/>
+                    <TableColumn fx:id="colMontant" text="Montant" prefWidth="120"/>
+                    <TableColumn fx:id="colStatut" text="Statut" prefWidth="150"/>
+                    <TableColumn fx:id="colReservation" text="Réservation" prefWidth="150"/>
+                    <TableColumn fx:id="colUtilisateur" text="Utilisateur" prefWidth="180"/>
+                </columns>
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

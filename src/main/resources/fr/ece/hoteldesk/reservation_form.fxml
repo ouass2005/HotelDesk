@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="461.0" prefWidth="434.0" stylesheets="@reservation_form.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="fr.ece.hoteldesk.controller.ReservationFormController">
+
+    <center>
+        <VBox alignment="CENTER" spacing="15" styleClass="card">
+
+            <Label styleClass="title" text="Réservation — Fiche" />
+
+            <ComboBox fx:id="clientBox" promptText="Sélectionner un client" />
+            <ComboBox fx:id="chambreBox" promptText="Sélectionner une chambre" />
+
+            <DatePicker fx:id="dateDebutPicker" promptText="Date début" />
+            <DatePicker fx:id="dateFinPicker" promptText="Date fin" />
+
+            <TextField fx:id="statutField" promptText="Statut (Confirmée, Annulée...)" />
+
+            <HBox alignment="CENTER" spacing="15">
+                <Button fx:id="okButton" styleClass="action-button" text="Enregistrer" />
+                <Button fx:id="cancelButton" styleClass="cancel-button" text="Annuler" />
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

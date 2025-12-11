@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="fr.ece.hoteldesk.controller.ReservationController"
+      spacing="20"
+      stylesheets="@reservation.css">
+
+
+    <Label text="Gestion des Réservations" styleClass="page-title"/>
+
+
+    <HBox spacing="10">
+        <Button text="Ajouter"  onAction="#addReservation"    styleClass="action-button"/>
+        <Button text="Modifier" onAction="#editReservation"   styleClass="action-button"/>
+        <Button text="Supprimer" onAction="#deleteReservation" styleClass="delete-button"/>
+
+        <!-- Recherche -->
+        <Pane HBox.hgrow="ALWAYS"/>
+        <TextField fx:id="searchField" promptText="Rechercher..." styleClass="search-field"/>
+    </HBox>
+
+
+    <TableView fx:id="reservationTable" VBox.vgrow="ALWAYS" styleClass="table-view">
+
+        <columns>
+            <TableColumn fx:id="colClient"        text="Client"/>
+            <TableColumn fx:id="colChambre"       text="Chambre"/>
+            <TableColumn fx:id="colDateDebut"     text="Date Début"/>
+            <TableColumn fx:id="colDateFin"       text="Date Fin"/>
+            <TableColumn fx:id="colStatut"        text="Statut"/>
+            <TableColumn fx:id="colMontant"       text="Montant (€)"/>
+        </columns>
+
+    </TableView>
+
+</VBox>

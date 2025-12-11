@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="fr.ece.hoteldesk.controller.DashboardHomeController"
+            style="-fx-background-color: #F5F7FA;">
+
+
+    <top>
+        <VBox spacing="4" alignment="CENTER_LEFT"
+              style="-fx-background-color: linear-gradient(to right, #163c29, #163c29);
+                     -fx-padding: 20;">
+            <Label  text="DASHBOARD"
+                   style="-fx-text-fill: white; -fx-font-size: 26px; -fx-font-weight: bold;" />
+
+            <Label text="Aperçu général des activités de l'hôtel"
+                   style="-fx-text-fill: #D9E6F2; -fx-font-size: 14px;" />
+        </VBox>
+    </top>
+
+
+    <center>
+        <VBox spacing="40" alignment="TOP_CENTER" style="-fx-padding: 40;">
+
+
+            <Label text="Statistiques du jour"
+                   style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #3A3A3A;" />
+
+
+            <HBox spacing="35" alignment="CENTER">
+
+
+                <VBox spacing="12" alignment="CENTER"
+                      style="-fx-background-color: white;
+                             -fx-padding: 25;
+                             -fx-min-width: 200;
+                             -fx-background-radius: 16;
+                             -fx-effect: dropshadow(gaussian, #C7D3E0, 15,0.2,0,4);">
+                    <Label text="👥" style="-fx-font-size: 40;" />
+                    <Label fx:id="nbClients" text="0"
+                           style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #163c29;" />
+                    <Label text="Clients"
+                           style="-fx-font-size: 16; -fx-text-fill: #6A6A6A;" />
+                </VBox>
+
+
+                <VBox spacing="12" alignment="CENTER"
+                      style="-fx-background-color: white;
+                             -fx-padding: 25;
+                             -fx-min-width: 200;
+                             -fx-background-radius: 16;
+                             -fx-effect: dropshadow(gaussian, #C7D3E0, 15,0.2,0,4);">
+                    <Label text="🏨" style="-fx-font-size: 40;" />
+                    <Label fx:id="nbChambres" text="0"
+                           style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #163c29;" />
+                    <Label text="Chambres"
+                           style="-fx-font-size: 16; -fx-text-fill: #6A6A6A;" />
+                </VBox>
+
+
+                <VBox spacing="12" alignment="CENTER"
+                      style="-fx-background-color: white;
+                             -fx-padding: 25;
+                             -fx-min-width: 200;
+                             -fx-background-radius: 16;
+                             -fx-effect: dropshadow(gaussian, #C7D3E0, 15,0.2,0,4);">
+                    <Label text="📅" style="-fx-font-size: 40;" />
+                    <Label fx:id="nbReservations" text="0"
+                           style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #163c29;" />
+                    <Label text="Réservations"
+                           style="-fx-font-size: 16; -fx-text-fill: #6A6A6A;" />
+                </VBox>
+
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

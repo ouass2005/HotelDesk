@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="fr.ece.hoteldesk.controller.ChambreController"
+      stylesheets="@client.css">
+
+    <padding>
+        <Insets top="10" left="10" right="10" bottom="10"/>
+    </padding>
+
+    <!-- TITRE -->
+    <Label text="Gestion des Chambres" styleClass="page-title"/>
+
+    <!-- BARRE DE RECHERCHE + BOUTONS -->
+    <HBox spacing="10">
+        <TextField fx:id="searchField" promptText="Rechercher une chambre..." HBox.hgrow="ALWAYS"/>
+
+        <Button text="Ajouter" onAction="#addChambre" styleClass="action-button"/>
+        <Button text="Modifier" onAction="#editChambre" styleClass="action-button"/>
+        <Button text="Supprimer" onAction="#deleteChambre" styleClass="delete-button"/>
+    </HBox>
+
+    <!-- TABLEAU -->
+    <TableView fx:id="chambreTable" prefHeight="500">
+        <columns>
+            <TableColumn fx:id="colNumero" text="Numéro"/>
+            <TableColumn fx:id="colType" text="Type"/>
+            <TableColumn fx:id="colPrix" text="Prix (€)"/>
+            <TableColumn fx:id="colEtat" text="État"/>
+        </columns>
+    </TableView>
+
+</VBox>

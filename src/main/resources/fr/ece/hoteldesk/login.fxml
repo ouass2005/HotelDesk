@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="fr.ece.hoteldesk.controller.LoginController"
+            stylesheets="@assets.css">
+
+
+    <children>
+        <ImageView fitWidth="1280" fitHeight="800" preserveRatio="false" AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+            <image><Image url="@images/Background.jpeg"/></image>
+        </ImageView>
+
+        <StackPane AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+            <children>
+
+
+                <VBox alignment="TOP_CENTER"
+                      spacing="18"
+                      prefWidth="420" maxWidth="420"
+                      prefHeight="520" maxHeight="520"
+                      styleClass="login-card">
+
+                    <padding><Insets top="28" right="28" bottom="28" left="28"/></padding>
+
+
+                    <StackPane alignment="CENTER">
+                        <Circle radius="36" styleClass="avatar-ring"/>
+                        <ImageView fitHeight="40" fitWidth="40" preserveRatio="true">
+                            <image><Image url="@images/ProfileLogin.jpeg"/></image>
+                        </ImageView>
+                    </StackPane>
+
+
+                    <Label text="HotelDesk — Connexion" styleClass="login-title">
+                        <font><Font name="Montserrat SemiBold" size="18"/></font>
+                    </Label>
+
+
+                    <VBox spacing="10" alignment="CENTER_LEFT" prefWidth="364" maxWidth="364">
+
+                        <Label text="Nom d'utilisateur :" styleClass="form-label"/>
+                        <TextField fx:id="usernameField" promptText="Email ou identifiant" styleClass="form-field" maxWidth="364"/>
+
+                        <Label text="Mot de passe :" styleClass="form-label"/>
+                        <PasswordField fx:id="passwordField" promptText="Votre mot de passe" styleClass="form-field" maxWidth="364"/>
+
+                        <Button text="Se connecter"  alignment="CENTER" onAction="#login" styleClass="login-button" maxWidth="180"/>
+
+                        <Label fx:id="messageLabel" styleClass="error-message"/>
+                    </VBox>
+                </VBox>
+
+            </children>
+        </StackPane>
+    </children>
+</AnchorPane>

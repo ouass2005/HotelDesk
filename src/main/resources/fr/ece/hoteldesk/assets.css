@@ -1,0 +1,65 @@
+
+.login-card {
+    -fx-background-color: rgba(20, 30, 25, 0.65); /* verre fumé vert sombre */
+    -fx-background-radius: 18;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 24, 0.3, 0, 8);
+    -fx-border-radius: 18;
+    -fx-border-color: rgba(255,255,255,0.10);
+    -fx-border-width: 1;
+}
+
+
+.avatar-ring {
+    -fx-fill: radial-gradient(center 50% 45%, radius 80%, rgba(255,255,255,0.95), rgb(255, 255, 255));
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 10, 0.3, 0, 2);
+}
+
+
+.login-title {
+    -fx-text-fill: white;
+    -fx-padding: 6 14 10 14;
+    -fx-background-color: rgba(20, 30, 25, 0.55);
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 12, 0.3, 0, 4);
+}
+
+
+.form-label {
+    -fx-text-fill: rgba(255,255,255,0.95);
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+
+.form-field, .password-field {
+    -fx-background-color: linear-gradient(to bottom, rgba(255,255,255,0.92), rgba(255,255,255,0.86));
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+    -fx-font-size: 13px;
+    -fx-text-fill: #1c1c1c;
+    -fx-effect: innershadow(gaussian, rgba(0,0,0,0.10), 6, 0.2, 0, 1);
+    -fx-border-color: rgba(0,0,0,0.08);
+    -fx-border-radius: 10;
+}
+.form-field:focused, .password-field:focused {
+    -fx-border-color: #1b5e3a;     /* vert hôtel */
+    -fx-effect: dropshadow(gaussian, rgba(27,94,58,0.25), 12, 0.3, 0, 2);
+}
+
+
+.login-button {
+    -fx-background-color: linear-gradient(to bottom, #17402b, #17402b);
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-background-radius: 10;
+    -fx-padding: 10 16 10 16;
+}
+.login-button:hover { -fx-background-color: linear-gradient(to bottom, #1f6a42, #1a4630); }
+.login-button:pressed { -fx-background-color: #133825; }
+
+
+.error-message {
+    -fx-text-fill: #ffdddd;
+    -fx-font-size: 12px;
+    -fx-padding: 6 0 0 2;
+}

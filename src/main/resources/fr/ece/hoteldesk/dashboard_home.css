@@ -1,0 +1,67 @@
+.home-root {
+    -fx-background-color: transparent;
+    -fx-fit-to-width: true;
+}
+
+/* ===== Banner ===== */
+.welcome-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f3d2e;
+}
+.welcome-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+}
+.hero {
+    -fx-background-color: linear-gradient(to right, rgba(19,95,66,0.25), rgba(15,61,46,0.25));
+    -fx-background-radius: 16;
+    -fx-padding: 28;
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+.hero-text {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 10, 0.2, 0, 2);
+}
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 16 18;
+    -fx-spacing: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 10, 0.25, 0, 3);
+    -fx-min-width: 240;
+}
+.stat-icon {
+    -fx-background-color: linear-gradient(to bottom, #135f42, #0f3d2e);
+    -fx-background-radius: 10;
+    -fx-min-width: 48;
+    -fx-min-height: 48;
+    -fx-alignment: center;
+}
+.stat-title {
+    -fx-font-size: 13px;
+    -fx-text-fill: #666;
+}
+.stat-value {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #135f42;
+}
+.center-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 22;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0.25, 0, 2);
+}
+.center-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f3d2e;
+}
+.center-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #333;
+}

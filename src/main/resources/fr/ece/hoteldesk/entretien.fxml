@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="fr.ece.hoteldesk.controller.EntretienController"
+            stylesheets="@client.css">
+
+
+    <top>
+
+        <VBox spacing="10">
+            <Label text="Gestion des Entretiens" styleClass="page-title"/>
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+
+
+            <HBox spacing="10">
+                <Button text="Ajouter"   onAction="#addEntretien"   styleClass="action-button"/>
+                <Button text="Modifier"  onAction="#editEntretien"  styleClass="action-button"/>
+                <Button text="Supprimer" onAction="#deleteEntretien" styleClass="delete-button"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+                <TextField fx:id="searchField" promptText="Rechercher..."/>
+            </HBox>
+        </VBox>
+    </top>
+
+
+    <center>
+        <TableView fx:id="entretienTable" prefHeight="500" prefWidth="900">
+
+            <columns>
+                <TableColumn fx:id="colChambre" text="Chambre" prefWidth="160"/>
+                <TableColumn fx:id="colEtat" text="État" prefWidth="140"/>
+                <TableColumn fx:id="colDate" text="Date" prefWidth="140"/>
+                <TableColumn fx:id="colCommentaire" text="Commentaire" prefWidth="260"/>
+                <TableColumn fx:id="colUtilisateur" text="Agent" prefWidth="200"/>
+            </columns>
+
+        </TableView>
+    </center>
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+</BorderPane>
